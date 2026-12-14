@@ -1,0 +1,31 @@
+{
+ "trackId": 6806840594,
+ "trackName": "Sliced Body: 3D Anatomy",
+ "version": "1.0.1",
+ "minimumOsVersion": "18.0",
+ "genres": [
+  "Education",
+  "Medical"
+ ],
+ "releaseDate": "2026-09-18T07:00:00Z",
+ "trackViewUrl": "https://apps.apple.com/gb/app/sliced-body-3d-anatomy/id6806840594?uo=4",
+ "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/9f/ab/0a9fab6c-61c9-dbcc-015d-c77291f872b5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+ "screenshotUrls": [
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/47/37/a44737ff-c8c3-dd1c-bce1-27291199bedb/01-home.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/b5/e0/7bb5e05b-fd68-1b56-cdca-faeef5934faf/02-torso-coronal.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/4a/48/744a48e1-19d9-8b7a-f4dc-ddf94a0d8768/08-shoulder.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/78/26/587826ff-137f-1477-bc81-e4b1cc62a0e7/09-brain-mri.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/f1/74/0bf174ac-7d32-4169-38cf-6aad35236a64/06-headjaw-axial.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/1d/33/761d334b-c452-c556-baf8-94c2358bda04/10-3d-view.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/b6/d8/4bb6d88b-361f-9e02-3c2b-e2a4e422cfac/07-headjaw-coronal.png/320x480bb.jpg"
+ ],
+ "ipadScreenshotUrls": [
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/4a/43/cf4a43f1-fbbe-7e82-dcaf-2ef9364d7245/01-home.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/05/7d/c2057d7f-ace7-0179-239c-d0191d95e39c/02-torso-coronal.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/70/4e/60704eed-32b9-a1a0-072c-ddd96d616e96/08-3d-view.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/54/32/f354321b-dad3-7809-7894-32ea149ce493/07-brain-mri.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/b9/80/03b9804b-4a9f-f7b9-3695-b88fd85140df/06-headjaw-axial.png/360x480bb.jpg"
+ ],
+ "formattedPrice": "Free",
+ "userRatingCount": 0
+}
