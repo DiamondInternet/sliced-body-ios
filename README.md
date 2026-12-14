@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.jpg" alt="Sliced Body: 3D Anatomy" width="100%"></p>
 
-<h1 align="center"><img src="assets/icon.png" width="36" align="absmiddle" alt=""> Sliced Body: 3D Anatomy from real CT and MRI scans</h1>
+<h1 align="center"><img src="assets/icon-v2.png" width="36" align="absmiddle" alt=""> Sliced Body: 3D Anatomy from real CT and MRI scans</h1>
 
 <p align="center"><b>Scroll through genuine CT and MRI data one slice at a time, the way a radiologist reads the body. Fully offline.</b></p>
 
